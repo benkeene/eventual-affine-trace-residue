@@ -1,7 +1,7 @@
 /-
-Copyright (c) 2026 benkeene. All rights reserved.
+Copyright (c) 2026 Ben Keene. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
-Authors: benkeene
+Authors: Ben Keene
 
 Statements of record for the Palomar submission. Imports are Mathlib-only; every statement of record
 ends in a deliberate `sorry` (the Comparator convention). Proofs are in `Solution.lean`, which does not

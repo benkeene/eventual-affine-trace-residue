@@ -5,7 +5,7 @@ project:
   library: EventualAffineTraceResidue
   namespace: EventualAffineTraceResidue
   licence: Apache-2.0
-  authors: ["benkeene"]
+  authors: ["Ben Keene"]
   summary: "The trace residue |H_λ \\ tr(H_λ)| of the shifted numerical semigroups H_λ = ⟨n + λw + r_i⟩ is eventually an affine function Aλ + B of λ, with A ≥ 0."
   description: >-
     For integers k ≥ 2, offsets 0 = r_0 < r_1 < ... < r_k = w with d = gcd(r_1, ..., r_k), and n > 0

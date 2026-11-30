@@ -53,7 +53,33 @@ CI comparator. Decisions of scope, promotion and submission are Ben Keene's.
 
 ## Palomar entry and citation
 
-TODO: filled after registration (entry id, version, pinned commit, citation).
+Registered as [PALOMAR-2026-11-27-000068](https://palomar-registry.org/entry?id=PALOMAR-2026-11-27-000068), in one
+immutable version:
+
+- [version 1](https://palomar-registry.org/entry?id=PALOMAR-2026-11-27-000068&version=1), registered 2026-11-27 at commit
+  `72fa5a92370b2ddc35285768a3365c905fd0ceeb`; automated review: no warnings (outcome recorded as "neutral").
+
+Palomar's mechanical verification (https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/46047720911) checked
+the statement of record (`EventualAffineTraceResidue.trace_residue_eventually_affine`) with Comparator, replayed through
+the nanoda and con-ron kernels, using only `propext`, `Classical.choice` and `Quot.sound`. The automated review
+(codex:gpt-6-sol) is not human peer review and not an endorsement.
+
+Cite version 1 (Palomar's citation block for the registered record; the registered author name is the GitHub
+handle `benkeene`, taken from `records.yaml`):
+
+```bibtex
+@misc{palomar-2026-11-27-000068-v1,
+  author = {{benkeene}},
+  title = {{Eventual affine trace residue in shifted numerical semigroups}},
+  year = {2026},
+  howpublished = {Palomar, PALOMAR-2026-11-27-000068 v1},
+  url = {https://palomar-registry.org/entry?id=PALOMAR-2026-11-27-000068&version=1},
+}
+```
+
+Source: https://github.com/benkeene/eventual-affine-trace-residue at the commit above; Palomar also preserves a copy
+(https://github.com/PalomarArchive/benkeene--eventual-affine-trace-residue--902ff709d036, tag
+`palomar/PALOMAR-2026-11-27-000068-v1/72fa5a9…`). Commits on main after `72fa5a9` are not part of version 1.
 
 ## Submission
 
